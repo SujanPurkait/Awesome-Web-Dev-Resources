@@ -51,6 +51,7 @@ Maintained by [Sujan Purkait](https://github.com/SujanPurkait) — IT Engineer b
 - [PokeAPI](https://pokeapi.co/) — Pokémon data API, great for practice projects.
 - [The Movie Database (TMDB)](https://developer.themoviedb.org/) — Movies & TV data API.
 - [Unsplash API](https://unsplash.com/developers) — Free high-quality photos API.
+- [FairValid](https://fairvalid.com/help/api) — Email-verification API with an account and API key required; 300 monthly free credits shared with FairMatch, with paid additional use.
 - [GitHub REST API](https://docs.github.com/en/rest) — Build tools on top of GitHub.
 - [CoinGecko API](https://www.coingecko.com/en/api) — Cryptocurrency prices and market data.
 - [Open-Meteo](https://open-meteo.com/) — Free weather forecast API, no key needed.
