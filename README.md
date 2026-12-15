@@ -104,6 +104,7 @@ Maintained by [Sujan Purkait](https://github.com/SujanPurkait) — IT Engineer b
 - [Regex101](https://regex101.com/) — Build, test and debug regular expressions.
 - [Can I Use](https://caniuse.com/) — Browser support tables for web features.
 - [PageSpeed Insights](https://pagespeed.web.dev/) — Test your site's speed and Core Web Vitals.
+- [Akii Broken Links Auditor](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/v3.0.4/skills/broken-links/SKILL.md) — Free Claude Code skill that checks links in Markdown, MDX and HTML documentation repositories.
 - [TinyPNG](https://tinypng.com/) — Compress PNG/JPG images without losing quality.
 - [Squoosh](https://squoosh.app/) — Google's in-browser image compressor.
 - [Excalidraw](https://excalidraw.com/) — Sketch diagrams and wireframes quickly.
