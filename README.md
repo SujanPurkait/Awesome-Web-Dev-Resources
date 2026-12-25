@@ -99,6 +99,8 @@ Maintained by [Sujan Purkait](https://github.com/SujanPurkait) — IT Engineer b
 
 ## Developer Tools
 
+- [BestJSON JSON Diff](https://bestjson.com/json-diff) — Compare saved JSON structures locally in the browser without an account.
+
 - [DevTools Hub](https://sujanpurkait.github.io/DevTools-Hub/) — 16+ free tools in one page: JSON formatter, QR generator, JWT decoder, password generator & more. 100% private, runs in your browser.
 - [VS Code](https://code.visualstudio.com/) — The most popular code editor.
 - [Regex101](https://regex101.com/) — Build, test and debug regular expressions.
